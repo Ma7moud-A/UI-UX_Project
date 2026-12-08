@@ -5,6 +5,11 @@ A dashboard recreated from the course demo using CSS Grid and vanilla JavaScript
 **Student** Mahmoud Abu Amria    
 **University ID** University ID: 202404838
 
+Evaluation:
+7/10
+1. 3d heart is not working.
+2. icons are not svg. 
+3. animation is not as required. 
 ## Features
 
 - Responsive dashboard with a sidebar, two animation panels, and a scrollable lesson on HTML, CSS, and JavaScript.
